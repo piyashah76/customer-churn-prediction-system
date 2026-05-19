@@ -1,4 +1,4 @@
-# Customer Churn Prediction System Using Machine Learning
+\# Customer Churn Prediction System Using Machine Learning
 
 ## 📌 Project Overview
 This project predicts whether a telecom customer is likely to churn using machine learning algorithms.
@@ -37,4 +37,11 @@ The system uses customer information such as tenure, monthly charges, total char
 Dataset used:
 Telco Customer Churn Dataset from Kaggle
 
+---
 
+## ▶️ How to Run
+
+1. Install required libraries
+
+```bash
+pip install flask pandas numpy matplotlib scikit-learn
