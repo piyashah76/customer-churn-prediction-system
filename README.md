@@ -37,11 +37,4 @@ The system uses customer information such as tenure, monthly charges, total char
 Dataset used:
 Telco Customer Churn Dataset from Kaggle
 
----
 
-## ▶️ How to Run
-
-1. Install required libraries
-
-```bash
-pip install flask pandas numpy matplotlib scikit-learn
