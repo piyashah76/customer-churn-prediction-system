@@ -1,0 +1,11 @@
+CustomerID,Tenure,MonthlyCharges,TotalCharges,Contract,PaymentMethod,Churn
+1,1,29.85,29.85,Month-to-month,Electronic check,Yes
+2,34,56.95,1889.5,One year,Bank transfer,No
+3,2,53.85,108.15,Month-to-month,Electronic check,Yes
+4,45,42.30,1840.75,Two year,Credit card,No
+5,5,70.70,353.5,Month-to-month,Electronic check,Yes
+6,60,99.65,5979.3,Two year,Bank transfer,No
+7,12,89.10,1069.2,One year,Credit card,No
+8,8,29.75,238.0,Month-to-month,Electronic check,Yes
+9,48,84.80,4079.4,Two year,Credit card,No
+10,3,55.20,165.6,Month-to-month,Electronic check,Yes

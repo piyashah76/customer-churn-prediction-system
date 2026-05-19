@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Charts</title>
+</head>
+<body>
+    <h2>Charts</h2>
+    {% if scatter_chart %}
+        <p>Scatter Plot: Tenure vs MonthlyCharges (RF prediction)</p>
+        <img src="data:image/png;base64,{{ scatter_chart | safe }}" />
+    {% endif %}
+    {% if bar_chart %}
+        <p>Random Forest vs Decision Tree Prediction Counts</p>
+        <img src="data:image/png;base64,{{ bar_chart | safe }}" />
+    {% endif %}
+    <br><a href="/">Back to Prediction</a>
+</body>
+</html>
